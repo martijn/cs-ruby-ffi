@@ -1,0 +1,6 @@
+build/
+native_lib/bin/
+native_lib/obj/
+ruby/.bundle/
+ruby/vendor/
+ruby/Gemfile.lock
